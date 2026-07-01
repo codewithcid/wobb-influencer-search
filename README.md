@@ -4,7 +4,8 @@ A polished influencer-discovery app: search verified creators across **Instagram
 
 Built on the Wobb starter (React + TypeScript + Vite + Tailwind), then substantially reworked — bugs fixed, UI redesigned, state moved to Zustand, and the "Add to List" feature fully implemented.
 
-> **Live demo:** **https://codewithcid.github.io/wobb-influencer-search/**
+> **Live demo (Vercel):** **https://wobb-influencer-search-ochre.vercel.app**
+> **Mirror (GitHub Pages):** https://codewithcid.github.io/wobb-influencer-search/
 
 ---
 
